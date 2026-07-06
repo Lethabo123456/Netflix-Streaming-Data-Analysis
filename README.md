@@ -96,7 +96,7 @@ The dataset was cleaned before analysis by:
 - TV Shows make up approximately **30.4%** of the catalog.
 - The United States produces the largest amount of Netflix content.
 - India ranks as the second-largest content producer.
-- International TV Shows and Documentaries are among the most common genres.
+- International Movies and Drama are among the most common genres.
 - Netflix experienced rapid content growth between **2016 and 2020**.
 - TV-MA is the most common content rating.
 - Rajiv Chilaka is the director with the highest number of titles in the dataset.
