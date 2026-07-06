@@ -189,6 +189,6 @@ The SQL folder is organized into four scripts:
 
 Aspiring Data Analyst
 
-LinkedIn: *(Add your LinkedIn URL here)*
+LinkedIn: *https://www.linkedin.com/in/lethabo-ledwaba-104980370/*
 
-GitHub: *(Add your GitHub URL here)*
+GitHub: *https://github.com/Lethabo123456/Netflix-Streaming-Data-Analysis*
